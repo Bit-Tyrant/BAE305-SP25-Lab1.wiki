@@ -1,15 +1,23 @@
-Lab Report Title: Lab 1 — Knowing Your Instruments
+#  Lab 1 — Knowing Your Instruments
+
+***
 Names of people involved (group members): Zachary Lloyd, Z Uruakpa, Andrew Meade
 Date work was submitted: 1/23/25
-Introduction or Summary: Short introduction of work (one or two paragraphs) with:
+***
+## Introduction or Summary: 
+Short introduction of work (one or two paragraphs) with:
 Objective 1 is to test the equipment, verifying values.
 Summary of work performed
 Summary of outcome
-Methods/Tests: Engineering documentation necessary to repeat the project. Should include:
+***
+## Methods/Tests: 
+Engineering documentation necessary to repeat the project. Should include:
 
 Drawings
 Pictures
-Results: Data or outcome from the work. Should include:
+***
+## Results: 
+Data or outcome from the work. Should include:
 
 OBJECTIVE 1
 1.)
@@ -36,6 +44,10 @@ DQ2: They agree, perhaps because it’s more sensitive, and perhaps because it h
 Tables
 Drawings
 Pictures
-Discussion: What you can learn from the results obtained. Should include:
+***
+## Discussion: 
+What you can learn from the results obtained. Should include:
 Answers to proposed questions.
-Conclusion: Most important things derived/learned from the lab and report (one or two paragraphs).
+***
+## Conclusion: 
+Most important things derived/learned from the lab and report (one or two paragraphs).
