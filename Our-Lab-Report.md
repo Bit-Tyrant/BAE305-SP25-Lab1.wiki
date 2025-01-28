@@ -12,6 +12,14 @@ Summary of outcome
 ***
 ## Methods/Tests: 
 Engineering documentation necessary to repeat the project. Should include:
+![image](https://github.com/user-attachments/assets/62809bdc-f55b-4ec1-854d-1dc3a74ca9a1)
+
+![image](https://github.com/user-attachments/assets/ddf62b9d-347a-4f39-a80c-55db1e147a94)
+
+![image](https://github.com/user-attachments/assets/7b96368e-83c5-48d8-9ac0-79ee83ca7500)
+
+![image](https://github.com/user-attachments/assets/ad0f1a96-1dd5-496b-be2f-ed3fe4785e74)
+
 
 Drawings
 Pictures
