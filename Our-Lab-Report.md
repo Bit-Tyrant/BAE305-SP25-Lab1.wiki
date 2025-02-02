@@ -11,16 +11,16 @@ Once completed, it became apparent that the DMM was the most reliable instrument
 ***
 ## Methods/Tests: 
 ![image](https://github.com/user-attachments/assets/62809bdc-f55b-4ec1-854d-1dc3a74ca9a1)
-*Image 1.*
+*Image 1.* The initial breadboard setup, including the resistors and capacitors we'd be testing.
 
 ![image](https://github.com/user-attachments/assets/ddf62b9d-347a-4f39-a80c-55db1e147a94)
-*Image 2.*
+*Image 2.* Andrew testing a resistor using a DMM. Here, he attaches the alligator clips to either end of the resistor, placing the DMM in parallel.*
 
 ![image](https://github.com/user-attachments/assets/7b96368e-83c5-48d8-9ac0-79ee83ca7500)
-*Image 3.*
+*Image 3.* Having hooked up the Oscilloscope, we can begin to set up the circuit as described in the lab report.
 
 ![image](https://github.com/user-attachments/assets/ad0f1a96-1dd5-496b-be2f-ed3fe4785e74)
-*Image 4.*
+*Image 4.* Dr. Jarro adjusts the new function generator as he verifies that there is something well and truly funky with the numbers we were getting.
 
 ***
 ## Results: 
