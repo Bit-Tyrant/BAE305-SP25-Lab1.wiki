@@ -5,24 +5,23 @@ Names of people involved (group members): Zachary Lloyd,  Andrew Meade, Z Uruakp
 Date work was submitted: 2/3/25
 ***
 ## Summary: 
-Short introduction of work (one or two paragraphs) with:
-Objective 1 is to test the equipment, verifying values.
-Summary of work performed
-Summary of outcome
+The intent of the lab is to familiarize ourselves with electronic test equipment we'll be using in future lab assignments. In objective 1: we'll use the lab equipment described in the method section to measure and verify equipment, component, and circuit values.
+
+Once completed, it became apparent that the DMM was the most reliable instrument for measuring the output of equipment, more so than the readouts on the equipment themselves.
 ***
 ## Methods/Tests: 
-Engineering documentation necessary to repeat the project. Should include:
 ![image](https://github.com/user-attachments/assets/62809bdc-f55b-4ec1-854d-1dc3a74ca9a1)
+*Image 1.*
 
 ![image](https://github.com/user-attachments/assets/ddf62b9d-347a-4f39-a80c-55db1e147a94)
+*Image 2.*
 
 ![image](https://github.com/user-attachments/assets/7b96368e-83c5-48d8-9ac0-79ee83ca7500)
+*Image 3.*
 
 ![image](https://github.com/user-attachments/assets/ad0f1a96-1dd5-496b-be2f-ed3fe4785e74)
+*Image 4.*
 
-
-Drawings
-Pictures
 ***
 ## Results: 
 Data or outcome from the work. Should include:
