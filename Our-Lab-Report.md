@@ -67,14 +67,12 @@ Drawings
 Pictures
 ***
 ## Discussion: 
-What you can learn from the results obtained. Should include:
-Answers to proposed questions.
-*Discussion Question 1*
-The DMM consistently recorded 3.3e^-4 when attached to the circuit, likely due to the plates in the bread board. This is why the data is considered to be within tolerance in Objective 1.2
-
+We were able to get a good grasp of what all of our equipment measured in this lab. Except for a couple of instances we'll discuss, we got the different devices to agree with each other and were able to find all of our values effectively. While there was variation between expected and measured values, it was within tolerance for all components, and we only ran into two exceptions.
+*Discussion Question 1*When measuring the capacitance of the capacitors provided, the DMM consistently recorded 3.3e^-4 when attached to the circuit, likely due to the plates in the bread board having a parasitic capacitance. This was taken as a margin of error for this device and this is why the data is considered to be within tolerance in the results for Objective 1.2. 
 *Discussion Question 2* 
-They agree, perhaps because it’s more sensitive, and perhaps because it has more user input and because we want them to agree and be done with the lab. However, on the fluke DMM, the value was measured at 1.575 kHz vs. the 2 kHz supposedly delivered in the system, which remains unexplained, even after Dr. Jarro's in-depth investigation.
+When measuring the wave created by the function generator using the oscilloscope and Fluke DMM, we were able to verify the wave on the oscilloscope using cursors and counting squares. However, on the fluke DMM, the value was measured at 1.575 kHz vs. the 2 kHz supposedly delivered in the system, which remains unexplained, even after Dr. Jarro's in-depth investigation. We think there was some measurement error between the function generator and the DMM. 
 
 ***
 ## Conclusion: 
-Most important things derived/learned from the lab and report (one or two paragraphs).
+While most components can be accepted as their labelled values, there is always variation in manufacturing and wear and tear that makes it important to doublecheck expected values. While all the ones we checked were within their tolerances, there was always a difference compared to the expected values that might be important in very precise setups. Different measurement devices also have their own accompanying error, so if a value is incredibly crucial it should be verified multiple ways before being recorded as a result. We ran into issues with our DMM measuring capacitance when there was no capacitor attached, and that's a good example of the kind of error that might be a hang-up if you didn't know it was happening and were looking for the capacitance we were, in the micro or pico-farads range. We also had a larger unexplained error in the last section, measuring the wave produced by our function generator with the DMM. Despite trying multiple power supplies, oscilloscopes, and DMMs, we were unable to get the value of frequency to read as it was supposed to. While we were ultimately unable to solve that issue, we were at least able to find our expected values with other equipment and gain an understanding of the kinds of issues that can come up with verifying these values in a circuit. 
+ 
