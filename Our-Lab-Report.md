@@ -73,6 +73,7 @@ __Note:__ Polarity doesn't affect capacitance
 **Amazon Delivery Rating**
 *aka: the difference between what the power supply says it delivers, and what really gets there*
 |DMM (V)|Supply (V)|
+|-|-|
 |4.68|5.00|
 |1.49|1.50|
 |6.99|7.00|
@@ -82,6 +83,7 @@ __Note:__ Polarity doesn't affect capacitance
 
 **Frequency Generator (FQ) vs. Measurement**
 |Metric|Measured Value (kHz)|
+|-|-|
 |FQ|2|
 |Counting Squares|2|
 |Cursors|2|
