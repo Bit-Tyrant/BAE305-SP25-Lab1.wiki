@@ -10,6 +10,30 @@ The intent of the lab is to familiarize ourselves with electronic test equipment
 Once completed, it became apparent that the DMM was the most reliable instrument for measuring the output of equipment, more so than the readouts on the equipment themselves.
 ***
 ## Methods/Tests: 
+
+### Test Equipment:
+1. Fluke 87 V DMM
+2. Oscilloscope Tektronix TS2012
+3. Function Generator
+4. DC Power Supply
+5. Digital Multimeter
+6. A computer
+7. Four resistors of different values
+8. Four capacitors of different values
+
+## Procedure:
+The above-listed lab equipment was used to measure and verify equipment, component, and circuit values of four resistors and capacitors of different values, and was used to measure the voltage output of DC power supply as well as the function generator output.
+
+First, each resistor and capacitor were measured against their expected manufacturing value using a Fuke DMM. The actual value was compared within allowable values and tolerances to check for accuracy. This was done twice for good measure and all sources of error were accounted for and removed.
+
+The DC Power supply was powered on and its main output current was to minimum while its voltage values were set to +1.5V, then +7.0V, and then +12.0V, as well as the 3.3/5.0V and the 12V outputs. Leads to the DMM were double-checked to ensure they were set to measure voltage and the front dial was set to read D.C. voltage. Each of the set voltages was then measured with the DMM using the provided cables. DMM readings were then compared with the meter on the front of the power supply and the expected values for the auxiliary outputs and results were documented appropriately
+
+Finally, a 10KΩ resistor was connected to the output of the Function Generator and the Function Generator was set to produce a 2kHz sine wave of maximum amplitude, while its signal was observed using an oscilloscope.  
+The amplitude and frequency of the wave were then measured using 4 different methods: “Counting squares” on the oscilloscope screen, Using the moveable cursors on the oscilloscope, Using the measurement features of the oscilloscope, and using a Fluke DMM, and their values were compared to the dial settings on the Function Generator. Values were then collated in a table.
+
+
+##### Pictures below show the process:
+
 ![image](https://github.com/user-attachments/assets/62809bdc-f55b-4ec1-854d-1dc3a74ca9a1)
 *Image 1.* The initial breadboard setup, including the resistors and capacitors we'd be testing.
 
